@@ -19,17 +19,13 @@
 </div>
 
 ---
-
+ , 
 ### :man_technologist: About Me :
-I am a self-taught full stack development <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> student from Russia.
+Low-level C programmer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Russia.
+- I work on the development of microcontrollers used in equipment for nuclear power plants
+- As well as the commissioning of this equipment directly at the Akkuyu Nuclear Power Plant (Türkiye).
 
-- :telescope: I'm a self-taught programmer.
-
-- :seedling: I am currently proficient in layout, JavaScript, and Python.
-
-- :zap: I plan to learn React and Node.js soon.
-
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-ralph-black?style=flat&logo=vk&logoColor=white)](https://vk.com/aka.ralph)
+- :mailbox:How to reach me: tg @phphphdd
 
 ---
 
